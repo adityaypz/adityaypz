@@ -22,15 +22,15 @@
 
 ### What I do
 
-** Web3 & Smart Contracts**
+**Web3 & Smart Contracts**
 - Developing automated on-chain bots and Web3 user experiences.
 - Building NFT migration tools, seamless wallet integration (Aptos, Solana), and decentralized storage systems (IPFS).
 
-** AI & Full-Stack Development**
+**AI & Full-Stack Development**
 - Designing end-to-end AI content generation pipelines.
 - Building responsive, dynamic, and premium frontends with **Next.js**, **React.js**, and **Tailwind CSS**.
 
-** Automation & Backend**
+**Automation & Backend**
 - Building data engineering pipelines, scrapers, and automated scripts (e.g., auto-signup flows).
 - Designing modular APIs and rate-limited backend services using Node.js & Python.
 
