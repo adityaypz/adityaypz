@@ -15,10 +15,10 @@
 ### About me
 
 -  **Currently:** Full-Stack Web3 & AI Developer building the **Shelby SDK** for NocturnLabs.
--  **Focus:** Decentralized AI pipelines, Smart Contracts (Solana/Aptos), and Web3 Automation.
--  **Built:** Shelby NFT Migrator, MineBean Paper Trading, and various On-chain Tools.
+-  **Focus:** Decentralized AI pipelines, Smart Contracts (Solana/Aptos), Web3 Automation, and Security Auditing.
+-  **Built:** Shelby NFT Migrator, Shelby DataVault (Security Audit), Shelby Faucet dApp, MineBean Paper Trading, Custom Email Routing Automation, and various On-chain Tools.
 -  **Learning:** Advanced cryptography, zero-knowledge proofs, and scaling AI models.
--  **Ask me about:** Next.js, IPFS, API integrations, and how to automate repetitive tasks!
+-  **Ask me about:** Next.js, IPFS, API integrations, web scraping/automation, and how to automate repetitive tasks!
 
 ### What I do
 
